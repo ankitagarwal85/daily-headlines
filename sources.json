@@ -316,13 +316,6 @@
    "hours": 72
   },
   {
-   "id": "hindu-sport",
-   "name": "The Hindu",
-   "hint": "other-sport",
-   "url": "https://www.thehindu.com/sport/other-sports/feeder/default.rss",
-   "hours": 72
-  },
-  {
    "id": "hindu-movies",
    "name": "The Hindu",
    "hint": "films",
