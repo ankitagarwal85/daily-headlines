@@ -1,0 +1,41 @@
+name: Fetch headlines
+
+on:
+  schedule: # UTC; the first two are before breakfast in India
+    - cron: "23 0 * * *"
+    - cron: "23 1 * * *"
+    - cron: "23 7 * * *"
+    - cron: "23 12 * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency: fetch
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Fetch
+        run: |
+          mkdir out
+          git fetch -q origin data && git show origin/data:state.json > out/state.json || rm -f out/state.json
+          node headlines.mjs out
+      - name: Publish to the data branch (one commit, no history)
+        run: |
+          grep -q '^20' out/business.txt && grep -q '^20' out/general.txt || { echo "Nothing fetched; keeping the last list"; exit 1; }
+          cd out && git init -q -b data
+          git config user.name "headlines-bot" && git config user.email "headlines-bot@users.noreply.github.com"
+          git add . && git commit -qm "Headlines $(date -u +%FT%RZ)"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" data
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Keep the schedule on (GitHub pauses schedules in quiet public repositories)
+        run: gh api -X PUT "repos/${GITHUB_REPOSITORY}/actions/workflows/fetch.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}

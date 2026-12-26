@@ -1,0 +1,402 @@
+{
+ "_note": "Public news feeds: garment trade, fashion retail, cricket, general news. hint = the group a feed is listed under.",
+ "feeds": [
+  {
+   "id": "gn-apparel-exports",
+   "name": "Google News",
+   "hint": "apparel",
+   "gn": "\"apparel exports\" OR \"garment exports\" OR \"textile exports\" OR AEPC OR \"Confederation of Indian Textile Industry\"",
+   "when": "3d",
+   "hours": 72
+  },
+  {
+   "id": "gn-apparel-trade",
+   "name": "Google News",
+   "hint": "trade",
+   "gn": "(textile OR apparel OR garment) (CETA OR \"India-UK\" OR \"India-EU\" OR \"free trade agreement\" OR tariff OR \"Section 301\" OR RoDTEP OR RoSCTL)",
+   "when": "3d",
+   "hours": 72
+  },
+  {
+   "id": "gn-uk-retail",
+   "name": "Google News",
+   "hint": "retailers",
+   "gn": "(Primark OR \"Associated British Foods\" OR Tesco OR \"Marks & Spencer\" OR \"Next plc\") (sales OR profit OR results OR sourcing OR suppliers OR clothing OR shares) -\"opening times\" -\"opening hours\" -recall",
+   "when": "2d",
+   "hours": 48
+  },
+  {
+   "id": "gn-eu-retail",
+   "name": "Google News",
+   "hint": "retailers",
+   "gn": "(Inditex OR \"H&M\" OR \"C&A\" OR Zalando OR Shein OR Kik) (results OR profit OR sourcing OR suppliers OR stores OR regulation)",
+   "when": "2d",
+   "hours": 48
+  },
+  {
+   "id": "gn-zudio",
+   "name": "Google News",
+   "hint": "retailers",
+   "gn": "Zudio OR \"Trent Ltd\" OR \"Trent shares\" OR \"Reliance Trends\" OR \"Max Fashion\" OR \"Vishal Mega Mart\"",
+   "when": "3d",
+   "hours": 72
+  },
+  {
+   "id": "gn-us-apparel",
+   "name": "Google News",
+   "hint": "retailers",
+   "gn": "US apparel imports OR \"Gap Inc\" OR \"Walmart apparel\" OR \"Target apparel\" sourcing India",
+   "when": "3d",
+   "hours": 72
+  },
+  {
+   "id": "gn-rival-countries",
+   "name": "Google News",
+   "hint": "sourcing",
+   "gn": "(Bangladesh OR Vietnam OR \"Sri Lanka\" OR Cambodia OR Pakistan) (RMG OR garment OR apparel) exports",
+   "when": "3d",
+   "hours": 72
+  },
+  {
+   "id": "gn-cotton-yarn",
+   "name": "Google News",
+   "hint": "inputs",
+   "gn": "India cotton prices OR \"cotton yarn\" OR \"cotton import duty\" OR \"Cotton Corporation of India\" OR polyester yarn OR viscose",
+   "when": "3d",
+   "hours": 72
+  },
+  {
+   "id": "gn-labour",
+   "name": "Google News",
+   "hint": "factories",
+   "gn": "(\"labour codes\" OR \"minimum wages\" OR \"garment workers\") (Karnataka OR Odisha OR Bihar OR \"Uttar Pradesh\" OR Noida OR Bengaluru) -anganwadi",
+   "when": "4d",
+   "hours": 96
+  },
+  {
+   "id": "gn-states",
+   "name": "Google News",
+   "hint": "factories",
+   "gn": "(textile OR garment OR apparel) (Bengaluru OR Bangalore OR Karnataka OR Bhubaneswar OR Odisha OR Patna OR Bihar OR Noida) (policy OR park OR factory OR unit OR investment)",
+   "when": "5d",
+   "hours": 120
+  },
+  {
+   "id": "gn-compliance",
+   "name": "Google News",
+   "hint": "trade",
+   "gn": "(textile OR fashion OR apparel) (CSDDD OR \"digital product passport\" OR \"extended producer responsibility\" OR \"forced labour\" OR ecodesign OR \"supply chain due diligence\")",
+   "when": "7d",
+   "hours": 168
+  },
+  {
+   "id": "gn-freight",
+   "name": "Google News",
+   "hint": "trade",
+   "gn": "\"container freight\" OR \"Red Sea\" shipping OR \"freight rates\" India Europe",
+   "when": "3d",
+   "hours": 72
+  },
+  {
+   "id": "fashionunited-uk",
+   "name": "FashionUnited",
+   "hint": "retailers",
+   "url": "https://fashionunited.uk/rss-news",
+   "hours": 72
+  },
+  {
+   "id": "fashionunited-in",
+   "name": "FashionUnited India",
+   "hint": "retailers",
+   "url": "https://fashionunited.in/rss-news",
+   "hours": 96
+  },
+  {
+   "id": "just-style",
+   "name": "Just Style",
+   "hint": "sourcing",
+   "url": "https://www.just-style.com/feed/",
+   "hours": 96
+  },
+  {
+   "id": "retail-gazette",
+   "name": "Retail Gazette",
+   "hint": "retailers",
+   "url": "https://www.retailgazette.co.uk/feed/",
+   "hours": 72
+  },
+  {
+   "id": "et-retail-apparel",
+   "name": "ETRetail",
+   "hint": "retailers",
+   "url": "https://retail.economictimes.indiatimes.com/rss/apparel-fashion",
+   "hours": 96
+  },
+  {
+   "id": "cricinfo",
+   "name": "ESPNcricinfo",
+   "hint": "cricket",
+   "url": "https://www.espncricinfo.com/rss/content/story/feeds/0.xml",
+   "hours": 48
+  },
+  {
+   "id": "bbc-cricket",
+   "name": "BBC Sport",
+   "hint": "cricket",
+   "url": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
+   "hours": 48
+  },
+  {
+   "id": "hindu-cricket",
+   "name": "The Hindu",
+   "hint": "cricket",
+   "url": "https://www.thehindu.com/sport/cricket/feeder/default.rss",
+   "hours": 48
+  },
+  {
+   "id": "cricinfo-live",
+   "name": "ESPNcricinfo scores",
+   "hint": "cricket-scores",
+   "url": "https://static.cricinfo.com/rss/livescores.xml"
+  },
+  {
+   "id": "gn-cricket-india",
+   "name": "Google News",
+   "hint": "cricket",
+   "gn": "India cricket (Test OR ODI OR T20I OR BCCI OR IPL OR squad) result OR schedule"
+  },
+  {
+   "id": "et-top",
+   "name": "Economic Times",
+   "hint": "india-business",
+   "url": "https://economictimes.indiatimes.com/rssfeedstopstories.cms"
+  },
+  {
+   "id": "et-economy",
+   "name": "Economic Times",
+   "hint": "india-business",
+   "url": "https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms"
+  },
+  {
+   "id": "mint-economy",
+   "name": "Mint",
+   "hint": "india-business",
+   "url": "https://www.livemint.com/rss/economy"
+  },
+  {
+   "id": "gn-india-politics",
+   "name": "Google News",
+   "hint": "politics",
+   "gn": "(Parliament OR \"Supreme Court\" OR \"Prime Minister Modi\" OR \"Election Commission\" OR Cabinet) India",
+   "when": "1d"
+  },
+  {
+   "id": "hindu-national",
+   "name": "The Hindu",
+   "hint": "politics",
+   "url": "https://www.thehindu.com/news/national/feeder/default.rss"
+  },
+  {
+   "id": "hindu-business",
+   "name": "The Hindu",
+   "hint": "india-business",
+   "url": "https://www.thehindu.com/business/feeder/default.rss"
+  },
+  {
+   "id": "hbl",
+   "name": "BusinessLine",
+   "hint": "india-business",
+   "url": "https://www.thehindubusinessline.com/feeder/default.rss"
+  },
+  {
+   "id": "bbc-world",
+   "name": "BBC",
+   "hint": "world",
+   "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+  },
+  {
+   "id": "bbc-business",
+   "name": "BBC",
+   "hint": "world-business",
+   "url": "https://feeds.bbci.co.uk/news/business/rss.xml"
+  },
+  {
+   "id": "gn-reuters-world",
+   "name": "Reuters",
+   "hint": "world",
+   "gn": "site:reuters.com world"
+  },
+  {
+   "id": "mint-markets",
+   "name": "Mint",
+   "hint": "markets",
+   "url": "https://www.livemint.com/rss/markets"
+  },
+  {
+   "id": "hindu-health",
+   "name": "The Hindu",
+   "hint": "health",
+   "url": "https://www.thehindu.com/sci-tech/health/feeder/default.rss",
+   "hours": 72
+  },
+  {
+   "id": "gn-reuters-business",
+   "name": "Reuters",
+   "hint": "world-business",
+   "gn": "site:reuters.com (economy OR business OR markets)"
+  },
+  {
+   "id": "gn-global-economy",
+   "name": "Google News",
+   "hint": "world-business",
+   "gn": "\"global economy\" OR \"Federal Reserve\" OR \"European Central Bank\" OR \"Bank of England\" OR \"oil prices\" OR \"China economy\"",
+   "when": "2d",
+   "hours": 48
+  },
+  {
+   "id": "et-markets",
+   "name": "Economic Times",
+   "hint": "markets",
+   "url": "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms"
+  },
+  {
+   "id": "bbc-tech",
+   "name": "BBC",
+   "hint": "technology",
+   "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+   "hours": 72
+  },
+  {
+   "id": "hindu-tech",
+   "name": "The Hindu",
+   "hint": "technology",
+   "url": "https://www.thehindu.com/sci-tech/technology/feeder/default.rss",
+   "hours": 72
+  },
+  {
+   "id": "bbc-science",
+   "name": "BBC",
+   "hint": "science",
+   "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+   "hours": 72
+  },
+  {
+   "id": "hindu-science",
+   "name": "The Hindu",
+   "hint": "science",
+   "url": "https://www.thehindu.com/sci-tech/science/feeder/default.rss",
+   "hours": 120
+  },
+  {
+   "id": "bbc-football",
+   "name": "BBC Sport",
+   "hint": "football",
+   "url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+   "hours": 48
+  },
+  {
+   "id": "bbc-tennis",
+   "name": "BBC Sport",
+   "hint": "other-sport",
+   "url": "https://feeds.bbci.co.uk/sport/tennis/rss.xml",
+   "hours": 72
+  },
+  {
+   "id": "bbc-golf",
+   "name": "BBC Sport",
+   "hint": "other-sport",
+   "url": "https://feeds.bbci.co.uk/sport/golf/rss.xml",
+   "hours": 72
+  },
+  {
+   "id": "bbc-f1",
+   "name": "BBC Sport",
+   "hint": "other-sport",
+   "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
+   "hours": 72
+  },
+  {
+   "id": "hindu-sport",
+   "name": "The Hindu",
+   "hint": "other-sport",
+   "url": "https://www.thehindu.com/sport/other-sports/feeder/default.rss",
+   "hours": 72
+  },
+  {
+   "id": "hindu-movies",
+   "name": "The Hindu",
+   "hint": "films",
+   "url": "https://www.thehindu.com/entertainment/movies/feeder/default.rss",
+   "hours": 72
+  },
+  {
+   "id": "bbc-arts",
+   "name": "BBC",
+   "hint": "films",
+   "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+   "hours": 72
+  },
+  {
+   "id": "gn-travel",
+   "name": "Google News",
+   "hint": "travel",
+   "gn": "(airline OR airport OR visa OR tourism) India travel",
+   "when": "2d",
+   "hours": 48
+  },
+  {
+   "id": "hindu-books",
+   "name": "The Hindu",
+   "hint": "books",
+   "url": "https://www.thehindu.com/books/feeder/default.rss",
+   "hours": 168
+  },
+  {
+   "id": "hindu-food",
+   "name": "The Hindu",
+   "hint": "food",
+   "url": "https://www.thehindu.com/food/feeder/default.rss",
+   "hours": 168
+  },
+  {
+   "id": "gn-autos",
+   "name": "Google News",
+   "hint": "cars",
+   "gn": "(car OR SUV OR \"electric vehicle\") India launch OR sales",
+   "when": "2d",
+   "hours": 48
+  },
+  {
+   "id": "gn-property",
+   "name": "Google News",
+   "hint": "property",
+   "gn": "India real estate OR housing prices OR \"property market\"",
+   "when": "3d",
+   "hours": 72
+  },
+  {
+   "id": "gn-bengaluru",
+   "name": "Google News",
+   "hint": "cities",
+   "gn": "Bengaluru city news",
+   "when": "1d",
+   "hours": 30
+  },
+  {
+   "id": "gn-mumbai",
+   "name": "Google News",
+   "hint": "cities",
+   "gn": "Mumbai city news",
+   "when": "1d",
+   "hours": 30
+  },
+  {
+   "id": "gn-delhi",
+   "name": "Google News",
+   "hint": "cities",
+   "gn": "Delhi NCR Noida city news",
+   "when": "1d",
+   "hours": 30
+  }
+ ]
+}
